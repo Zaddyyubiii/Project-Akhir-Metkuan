@@ -1,0 +1,10 @@
+# Folder library R lokal proyek; berisi package terinstal dan tidak perlu masuk repo.
+r_library/
+
+# File sementara atau histori sesi R.
+.Rhistory
+.RData
+.Ruserdata
+
+# File plot otomatis dari device R default.
+Rplots.pdf
